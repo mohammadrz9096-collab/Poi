@@ -1,0 +1,6 @@
+{
+  "name": "پارسی‌بان",
+  "description": "اپلیکیشن هوشمند آموزش، واژه‌نامه تحلیلی، تاریخ ادبیات، جزوه شب آزمون و آزمون‌ساز پیشرفته فارسی پایه دهم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,520 @@
+package com.example.ui.theme
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.ui.graphics.Color
+
+enum class AppThemeOption(
+    val id: String,
+    val titleFa: String,
+    val subtitleFa: String,
+    val isDark: Boolean,
+    val previewPrimary: Color,
+    val previewBackground: Color,
+    val previewAccent: Color
+) {
+    DARK_BROWN(
+        id = "dark_brown",
+        titleFa = "قهوه‌ای تیره (پیش‌فرض)",
+        subtitleFa = "چرم سوخته و زر ورق کلاسیک",
+        isDark = true,
+        previewPrimary = Color(0xFFE6B86A),
+        previewBackground = Color(0xFF1B120E),
+        previewAccent = Color(0xFFC87D4B)
+    ),
+    WARM_PARCHMENT(
+        id = "warm_parchment",
+        titleFa = "کاغذ کاهی کلاسیک",
+        subtitleFa = "مطالعه روزانه روی کاغذ دیوانی",
+        isDark = false,
+        previewPrimary = Color(0xFF7B341E),
+        previewBackground = Color(0xFFFAF3E6),
+        previewAccent = Color(0xFFB7791F)
+    ),
+    MIDNIGHT_NAVY(
+        id = "midnight_navy",
+        titleFa = "سرمه‌ای لاجوردی",
+        subtitleFa = "شب‌های ادبی و زرین",
+        isDark = true,
+        previewPrimary = Color(0xFFF2C14E),
+        previewBackground = Color(0xFF0E1624),
+        previewAccent = Color(0xFF4ECDC4)
+    ),
+    MINIMAL_WHITE(
+        id = "minimal_white",
+        titleFa = "سفید مینیمال",
+        subtitleFa = "شفاف، خلوت و امتحانی",
+        isDark = false,
+        previewPrimary = Color(0xFF1D4ED8),
+        previewBackground = Color(0xFFFAFAFC),
+        previewAccent = Color(0xFF0F766E)
+    ),
+    PERSIAN_TURQUOISE(
+        id = "persian_turquoise",
+        titleFa = "فیروزه‌ای نیشابور",
+        subtitleFa = "الهام از کاشی‌های ایرانی",
+        isDark = true,
+        previewPrimary = Color(0xFF4FD1C5),
+        previewBackground = Color(0xFF0C1D20),
+        previewAccent = Color(0xFFF6AD55)
+    ),
+    LITERARY_EMERALD(
+        id = "literary_emerald",
+        titleFa = "زمردی بوستان",
+        subtitleFa = "آرامش سبز و طلایی",
+        isDark = true,
+        previewPrimary = Color(0xFF68D391),
+        previewBackground = Color(0xFF0D1D16),
+        previewAccent = Color(0xFFE2B066)
+    ),
+    SUNSET_AMBER(
+        id = "sunset_amber",
+        titleFa = "کهربایی شیراز",
+        subtitleFa = "ارغوانی تیره و غروب",
+        isDark = true,
+        previewPrimary = Color(0xFFF4977A),
+        previewBackground = Color(0xFF1E1319),
+        previewAccent = Color(0xFFF6BD60)
+    ),
+    HIGH_CONTRAST_NIGHT(
+        id = "high_contrast",
+        titleFa = "کنتراست بالای شب",
+        subtitleFa = "وضوح بیشینه برای شب آزمون",
+        isDark = true,
+        previewPrimary = Color(0xFFFFD60A),
+        previewBackground = Color(0xFF000000),
+        previewAccent = Color(0xFF4CC9F0)
+    ),
+    SAFFRON_PISTACHIO(
+        id = "saffron_pistachio",
+        titleFa = "زعفران و پسته",
+        subtitleFa = "طراوت روشن بهاری و زرین",
+        isDark = false,
+        previewPrimary = Color(0xFF2D6A4F),
+        previewBackground = Color(0xFFF4F8F2),
+        previewAccent = Color(0xFFD97706)
+    ),
+    YAZD_TERRACOTTA(
+        id = "yazd_terracotta",
+        titleFa = "خشت و آجری یزد",
+        subtitleFa = "کاهگل گرم و سفال باستانی",
+        isDark = true,
+        previewPrimary = Color(0xFFE07A5F),
+        previewBackground = Color(0xFF221614),
+        previewAccent = Color(0xFFF2CC8F)
+    ),
+    ROYAL_RUBY(
+        id = "royal_ruby",
+        titleFa = "یاقوت و لاجورد",
+        subtitleFa = "تذهیب شاهنامه‌ای بنفش",
+        isDark = true,
+        previewPrimary = Color(0xFFC77DFF),
+        previewBackground = Color(0xFF160F24),
+        previewAccent = Color(0xFFFFB703)
+    ),
+    INK_SLATE(
+        id = "ink_slate",
+        titleFa = "جوهر و دود",
+        subtitleFa = "خاکستری چشم‌نواز خطاطی",
+        isDark = true,
+        previewPrimary = Color(0xFF94D2BD),
+        previewBackground = Color(0xFF1A1D21),
+        previewAccent = Color(0xFFEE9B00)
+    ),
+    SAFAVID_AZURE(
+        id = "safavid_azure",
+        titleFa = "آبی درباری اصفهان",
+        subtitleFa = "روشنی آسمان و کاشی لاجورد",
+        isDark = false,
+        previewPrimary = Color(0xFF0369A1),
+        previewBackground = Color(0xFFF0F7FC),
+        previewAccent = Color(0xFFB45309)
+    ),
+    ROSEWATER_AGATE(
+        id = "rosewater_agate",
+        titleFa = "گلاب و عقیق کاشان",
+        subtitleFa = "لطیف، ملایم و چشم‌نواز",
+        isDark = false,
+        previewPrimary = Color(0xFF9D174D),
+        previewBackground = Color(0xFFFFF5F7),
+        previewAccent = Color(0xFF0F766E)
+    );
+
+    companion object {
+        fun fromId(id: String?): AppThemeOption =
+            entries.firstOrNull { it.id == id } ?: DARK_BROWN
+    }
+}
+
+fun AppThemeOption.toColorScheme(): ColorScheme = when (this) {
+    AppThemeOption.DARK_BROWN -> darkColorScheme(
+        primary = Color(0xFFE6B86A),
+        onPrimary = Color(0xFF2B180B),
+        primaryContainer = Color(0xFF4A2E1E),
+        onPrimaryContainer = Color(0xFFFFE5B9),
+        secondary = Color(0xFFC87D4B),
+        onSecondary = Color(0xFF291305),
+        secondaryContainer = Color(0xFF3E261B),
+        onSecondaryContainer = Color(0xFFF8D6BD),
+        tertiary = Color(0xFF81B29A),
+        onTertiary = Color(0xFF0E251B),
+        tertiaryContainer = Color(0xFF243B31),
+        onTertiaryContainer = Color(0xFFC9EAD8),
+        background = Color(0xFF1B120E),
+        onBackground = Color(0xFFF5EAE0),
+        surface = Color(0xFF241813),
+        onSurface = Color(0xFFF5EAE0),
+        surfaceVariant = Color(0xFF33221B),
+        onSurfaceVariant = Color(0xFFD5C1B3),
+        surfaceContainerLowest = Color(0xFF140D0A),
+        surfaceContainerLow = Color(0xFF221712),
+        surfaceContainer = Color(0xFF2B1D17),
+        surfaceContainerHigh = Color(0xFF36251D),
+        surfaceContainerHighest = Color(0xFF422E24),
+        outline = Color(0xFF7D5F4E),
+        outlineVariant = Color(0xFF4D372B),
+        error = Color(0xFFFF8A80),
+        onError = Color(0xFF3B0808),
+        errorContainer = Color(0xFF5C1919),
+        onErrorContainer = Color(0xFFFFDAD6)
+    )
+
+    AppThemeOption.WARM_PARCHMENT -> lightColorScheme(
+        primary = Color(0xFF7B341E),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFF5DEC9),
+        onPrimaryContainer = Color(0xFF3A1307),
+        secondary = Color(0xFF9C6615),
+        onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFF6E3BA),
+        onSecondaryContainer = Color(0xFF3A2403),
+        tertiary = Color(0xFF2C6E5B),
+        onTertiary = Color(0xFFFFFFFF),
+        tertiaryContainer = Color(0xFFD0EDE4),
+        onTertiaryContainer = Color(0xFF0D3026),
+        background = Color(0xFFFAF3E6),
+        onBackground = Color(0xFF261A12),
+        surface = Color(0xFFFFFAF0),
+        onSurface = Color(0xFF261A12),
+        surfaceVariant = Color(0xFFEFE4D0),
+        onSurfaceVariant = Color(0xFF5C4B3E),
+        surfaceContainerLowest = Color(0xFFFFFFFF),
+        surfaceContainerLow = Color(0xFFF6EEDF),
+        surfaceContainer = Color(0xFFF0E5D3),
+        surfaceContainerHigh = Color(0xFFE8DAC4),
+        surfaceContainerHighest = Color(0xFFDFCEB5),
+        outline = Color(0xFF96806B),
+        outlineVariant = Color(0xFFD7C5AE),
+        error = Color(0xFFB3261E),
+        onError = Color(0xFFFFFFFF)
+    )
+
+    AppThemeOption.MIDNIGHT_NAVY -> darkColorScheme(
+        primary = Color(0xFFF2C14E),
+        onPrimary = Color(0xFF231A00),
+        primaryContainer = Color(0xFF382F1B),
+        onPrimaryContainer = Color(0xFFFFE59D),
+        secondary = Color(0xFF4ECDC4),
+        onSecondary = Color(0xFF002725),
+        secondaryContainer = Color(0xFF1A3A4A),
+        onSecondaryContainer = Color(0xFFBDF7F2),
+        tertiary = Color(0xFF93A8FF),
+        onTertiary = Color(0xFF091746),
+        background = Color(0xFF0E1624),
+        onBackground = Color(0xFFECF1F9),
+        surface = Color(0xFF141E30),
+        onSurface = Color(0xFFECF1F9),
+        surfaceVariant = Color(0xFF202D44),
+        onSurfaceVariant = Color(0xFFB4C2D8),
+        surfaceContainerLow = Color(0xFF152033),
+        surfaceContainer = Color(0xFF1B283E),
+        surfaceContainerHigh = Color(0xFF24334D),
+        outline = Color(0xFF536789),
+        outlineVariant = Color(0xFF2D3C57),
+        error = Color(0xFFFF897D),
+        onError = Color(0xFF410002)
+    )
+
+    AppThemeOption.MINIMAL_WHITE -> lightColorScheme(
+        primary = Color(0xFF1D4ED8),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFDBEAFE),
+        onPrimaryContainer = Color(0xFF0F266E),
+        secondary = Color(0xFF0F766E),
+        onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFCCFBF1),
+        onSecondaryContainer = Color(0xFF0B3B36),
+        tertiary = Color(0xFFB45309),
+        onTertiary = Color(0xFFFFFFFF),
+        background = Color(0xFFFAFAFC),
+        onBackground = Color(0xFF14171F),
+        surface = Color(0xFFFFFFFF),
+        onSurface = Color(0xFF14171F),
+        surfaceVariant = Color(0xFFECEFF5),
+        onSurfaceVariant = Color(0xFF4B5565),
+        surfaceContainerLow = Color(0xFFF4F6FA),
+        surfaceContainer = Color(0xFFEDF0F6),
+        surfaceContainerHigh = Color(0xFFE4E8F0),
+        outline = Color(0xFF8C96A6),
+        outlineVariant = Color(0xFFD5DCE6),
+        error = Color(0xFFDC2626),
+        onError = Color(0xFFFFFFFF)
+    )
+
+    AppThemeOption.PERSIAN_TURQUOISE -> darkColorScheme(
+        primary = Color(0xFF4FD1C5),
+        onPrimary = Color(0xFF002624),
+        primaryContainer = Color(0xFF133C3D),
+        onPrimaryContainer = Color(0xFFB8FAF3),
+        secondary = Color(0xFFF6AD55),
+        onSecondary = Color(0xFF2E1700),
+        secondaryContainer = Color(0xFF3E2B19),
+        onSecondaryContainer = Color(0xFFFFE1BC),
+        tertiary = Color(0xFF90CDF4),
+        onTertiary = Color(0xFF05243A),
+        background = Color(0xFF0C1D20),
+        onBackground = Color(0xFFE6F4F5),
+        surface = Color(0xFF11262A),
+        onSurface = Color(0xFFE6F4F5),
+        surfaceVariant = Color(0xFF1B363B),
+        onSurfaceVariant = Color(0xFFA9C8CC),
+        surfaceContainerLow = Color(0xFF13292D),
+        surfaceContainer = Color(0xFF173136),
+        surfaceContainerHigh = Color(0xFF1F3E44),
+        outline = Color(0xFF4C767C),
+        outlineVariant = Color(0xFF28484E),
+        error = Color(0xFFFF8B8B),
+        onError = Color(0xFF3D0606)
+    )
+
+    AppThemeOption.LITERARY_EMERALD -> darkColorScheme(
+        primary = Color(0xFF68D391),
+        onPrimary = Color(0xFF042614),
+        primaryContainer = Color(0xFF183D2A),
+        onPrimaryContainer = Color(0xFFC6F6D5),
+        secondary = Color(0xFFE2B066),
+        onSecondary = Color(0xFF2B1B03),
+        secondaryContainer = Color(0xFF3A2D1A),
+        onSecondaryContainer = Color(0xFFFDE6C2),
+        tertiary = Color(0xFF81E6D9),
+        onTertiary = Color(0xFF042622),
+        background = Color(0xFF0D1D16),
+        onBackground = Color(0xFFEAF5EE),
+        surface = Color(0xFF13271E),
+        onSurface = Color(0xFFEAF5EE),
+        surfaceVariant = Color(0xFF1D382C),
+        onSurfaceVariant = Color(0xFFB2CCB9),
+        surfaceContainerLow = Color(0xFF142920),
+        surfaceContainer = Color(0xFF1A3227),
+        surfaceContainerHigh = Color(0xFF223F32),
+        outline = Color(0xFF4E7460),
+        outlineVariant = Color(0xFF2B493A),
+        error = Color(0xFFFF8A80),
+        onError = Color(0xFF3B0808)
+    )
+
+    AppThemeOption.SUNSET_AMBER -> darkColorScheme(
+        primary = Color(0xFFF4977A),
+        onPrimary = Color(0xFF360E05),
+        primaryContainer = Color(0xFF4D2429),
+        onPrimaryContainer = Color(0xFFFFDBD0),
+        secondary = Color(0xFFF6BD60),
+        onSecondary = Color(0xFF2B1B00),
+        secondaryContainer = Color(0xFF432F1C),
+        onSecondaryContainer = Color(0xFFFFE5B8),
+        tertiary = Color(0xFFC3A6FF),
+        onTertiary = Color(0xFF230F4C),
+        background = Color(0xFF1E1319),
+        onBackground = Color(0xFFF7EAF0),
+        surface = Color(0xFF281A21),
+        onSurface = Color(0xFFF7EAF0),
+        surfaceVariant = Color(0xFF38242E),
+        onSurfaceVariant = Color(0xFFD6BBC7),
+        surfaceContainerLow = Color(0xFF271920),
+        surfaceContainer = Color(0xFF312028),
+        surfaceContainerHigh = Color(0xFF3D2832),
+        outline = Color(0xFF7D5A6B),
+        outlineVariant = Color(0xFF4D3340),
+        error = Color(0xFFFF8894),
+        onError = Color(0xFF40030D)
+    )
+
+    AppThemeOption.HIGH_CONTRAST_NIGHT -> darkColorScheme(
+        primary = Color(0xFFFFD60A),
+        onPrimary = Color(0xFF000000),
+        primaryContainer = Color(0xFF292400),
+        onPrimaryContainer = Color(0xFFFFEE88),
+        secondary = Color(0xFF4CC9F0),
+        onSecondary = Color(0xFF000000),
+        secondaryContainer = Color(0xFF082936),
+        onSecondaryContainer = Color(0xFFBFEFFF),
+        tertiary = Color(0xFF80ED99),
+        onTertiary = Color(0xFF000000),
+        background = Color(0xFF000000),
+        onBackground = Color(0xFFFFFFFF),
+        surface = Color(0xFF0D0D0D),
+        onSurface = Color(0xFFFFFFFF),
+        surfaceVariant = Color(0xFF1B1B1B),
+        onSurfaceVariant = Color(0xFFE0E0E0),
+        surfaceContainerLow = Color(0xFF111111),
+        surfaceContainer = Color(0xFF161616),
+        surfaceContainerHigh = Color(0xFF202020),
+        outline = Color(0xFF9E9E9E),
+        outlineVariant = Color(0xFF424242),
+        error = Color(0xFFFF595E),
+        onError = Color(0xFF000000)
+    )
+
+    AppThemeOption.SAFFRON_PISTACHIO -> lightColorScheme(
+        primary = Color(0xFF2D6A4F),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFD8F3DC),
+        onPrimaryContainer = Color(0xFF081C15),
+        secondary = Color(0xFFB45309),
+        onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFFEF3C7),
+        onSecondaryContainer = Color(0xFF451A03),
+        tertiary = Color(0xFF1B4332),
+        onTertiary = Color(0xFFFFFFFF),
+        tertiaryContainer = Color(0xFFB7E4C7),
+        onTertiaryContainer = Color(0xFF0B251B),
+        background = Color(0xFFF4F8F2),
+        onBackground = Color(0xFF142119),
+        surface = Color(0xFFFFFFFF),
+        onSurface = Color(0xFF142119),
+        surfaceVariant = Color(0xFFE2ECE0),
+        onSurfaceVariant = Color(0xFF425447),
+        surfaceContainerLow = Color(0xFFECF3EA),
+        surfaceContainer = Color(0xFFE4EDE2),
+        surfaceContainerHigh = Color(0xFFD9E5D6),
+        outline = Color(0xFF7B9080),
+        error = Color(0xFFB91C1C),
+        onError = Color(0xFFFFFFFF)
+    )
+
+    AppThemeOption.YAZD_TERRACOTTA -> darkColorScheme(
+        primary = Color(0xFFE07A5F),
+        onPrimary = Color(0xFF2E0D04),
+        primaryContainer = Color(0xFF4E241A),
+        onPrimaryContainer = Color(0xFFFFDBD2),
+        secondary = Color(0xFFF2CC8F),
+        onSecondary = Color(0xFF2D1E03),
+        secondaryContainer = Color(0xFF443219),
+        onSecondaryContainer = Color(0xFFFFEAC7),
+        tertiary = Color(0xFF81B29A),
+        onTertiary = Color(0xFF0E251B),
+        background = Color(0xFF221614),
+        onBackground = Color(0xFFF6ECE8),
+        surface = Color(0xFF2C1D1A),
+        onSurface = Color(0xFFF6ECE8),
+        surfaceVariant = Color(0xFF3C2925),
+        onSurfaceVariant = Color(0xFFD5BFB8),
+        surfaceContainerLow = Color(0xFF2A1B19),
+        surfaceContainer = Color(0xFF34221F),
+        surfaceContainerHigh = Color(0xFF402B27),
+        outline = Color(0xFF7D5E57),
+        error = Color(0xFFFF8A80),
+        onError = Color(0xFF3B0808)
+    )
+
+    AppThemeOption.ROYAL_RUBY -> darkColorScheme(
+        primary = Color(0xFFC77DFF),
+        onPrimary = Color(0xFF290647),
+        primaryContainer = Color(0xFF421969),
+        onPrimaryContainer = Color(0xFFF0DBFF),
+        secondary = Color(0xFFFFB703),
+        onSecondary = Color(0xFF2E1D00),
+        secondaryContainer = Color(0xFF452E09),
+        onSecondaryContainer = Color(0xFFFFE5A3),
+        tertiary = Color(0xFF8ECAE6),
+        onTertiary = Color(0xFF042636),
+        background = Color(0xFF160F24),
+        onBackground = Color(0xFFF2ECFA),
+        surface = Color(0xFF1F1631),
+        onSurface = Color(0xFFF2ECFA),
+        surfaceVariant = Color(0xFF2D2145),
+        onSurfaceVariant = Color(0xFFC8BBE0),
+        surfaceContainerLow = Color(0xFF1C142D),
+        surfaceContainer = Color(0xFF241A38),
+        surfaceContainerHigh = Color(0xFF2E2246),
+        outline = Color(0xFF6B5A8E),
+        error = Color(0xFFFF8994),
+        onError = Color(0xFF41000D)
+    )
+
+    AppThemeOption.INK_SLATE -> darkColorScheme(
+        primary = Color(0xFF94D2BD),
+        onPrimary = Color(0xFF032920),
+        primaryContainer = Color(0xFF193D34),
+        onPrimaryContainer = Color(0xFFC8F2E4),
+        secondary = Color(0xFFEE9B00),
+        onSecondary = Color(0xFF2B1A00),
+        secondaryContainer = Color(0xFF422C08),
+        onSecondaryContainer = Color(0xFFFFE0A6),
+        tertiary = Color(0xFFA8DADC),
+        onTertiary = Color(0xFF092527),
+        background = Color(0xFF1A1D21),
+        onBackground = Color(0xFFECEFF4),
+        surface = Color(0xFF22262C),
+        onSurface = Color(0xFFECEFF4),
+        surfaceVariant = Color(0xFF2E343D),
+        onSurfaceVariant = Color(0xFFB8C0CC),
+        surfaceContainerLow = Color(0xFF202429),
+        surfaceContainer = Color(0xFF272C33),
+        surfaceContainerHigh = Color(0xFF313740),
+        outline = Color(0xFF5D6673),
+        error = Color(0xFFFF8A80),
+        onError = Color(0xFF3B0808)
+    )
+
+    AppThemeOption.SAFAVID_AZURE -> lightColorScheme(
+        primary = Color(0xFF0369A1),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFE0F2FE),
+        onPrimaryContainer = Color(0xFF082F49),
+        secondary = Color(0xFFB45309),
+        onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFFEF3C7),
+        onSecondaryContainer = Color(0xFF451A03),
+        tertiary = Color(0xFF0F766E),
+        onTertiary = Color(0xFFFFFFFF),
+        background = Color(0xFFF0F7FC),
+        onBackground = Color(0xFF0F212E),
+        surface = Color(0xFFFFFFFF),
+        onSurface = Color(0xFF0F212E),
+        surfaceVariant = Color(0xFFE1EEF8),
+        onSurfaceVariant = Color(0xFF42596B),
+        surfaceContainerLow = Color(0xFFEBF4FB),
+        surfaceContainer = Color(0xFFE3EFF8),
+        surfaceContainerHigh = Color(0xFFD6E7F5),
+        outline = Color(0xFF7B9BB2),
+        error = Color(0xFFDC2626),
+        onError = Color(0xFFFFFFFF)
+    )
+
+    AppThemeOption.ROSEWATER_AGATE -> lightColorScheme(
+        primary = Color(0xFF9D174D),
+        onPrimary = Color(0xFFFFFFFF),
+        primaryContainer = Color(0xFFFCE7F3),
+        onPrimaryContainer = Color(0xFF500724),
+        secondary = Color(0xFF0F766E),
+        onSecondary = Color(0xFFFFFFFF),
+        secondaryContainer = Color(0xFFCCFBF1),
+        onSecondaryContainer = Color(0xFF0B3B36),
+        tertiary = Color(0xFFB45309),
+        onTertiary = Color(0xFFFFFFFF),
+        background = Color(0xFFFFF5F7),
+        onBackground = Color(0xFF29131C),
+        surface = Color(0xFFFFFFFF),
+        onSurface = Color(0xFF29131C),
+        surfaceVariant = Color(0xFFF8E5EC),
+        onSurfaceVariant = Color(0xFF6B4454),
+        surfaceContainerLow = Color(0xFFFDF0F4),
+        surfaceContainer = Color(0xFFF9E8EE),
+        surfaceContainerHigh = Color(0xFFF3DCE4),
+        outline = Color(0xFFAC7E90),
+        error = Color(0xFFBE123C),
+        onError = Color(0xFFFFFFFF)
+    )
+}
